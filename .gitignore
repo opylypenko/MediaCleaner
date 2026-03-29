@@ -1,0 +1,15 @@
+.DS_Store
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Build artifacts
+build/
+DerivedData/
+.DerivedData/
+.derivedData-device/
+
+# Local workspace settings
+MediaCleaner.xcodeproj/project.xcworkspace/xcshareddata/
